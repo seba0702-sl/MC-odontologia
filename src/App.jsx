@@ -110,7 +110,7 @@ export default function MCodontoWebsite() {
       whatsapp: 'https://wa.me/5491176768074',
       mapa: 'https://maps.google.com/?q=Av+de+Mayo+1262+Ramos+Mejia',
       fotos: [
-        '/imagenes/proximamente.png',
+        
         '/consultorios/frente-rm.jpeg',
         '/consultorios/recepcion-rm.jpeg',
         '/consultorios/sala-rm.jpeg'
